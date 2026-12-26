@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>码本 · iPhone 安装指南</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f0;color:#163f38;font:16px/1.65 system-ui;margin:0 auto;padding:30px 18px 60px;max-width:660px}
+small{letter-spacing:2px}h1{font-size:32px;margin:8px 0 12px}h2{font-size:20px;margin:0 0 10px}p{margin:10px 0}a{color:#076458;text-underline-offset:3px}
+section{padding:20px;background:white;border:1px solid #d6e3db;border-radius:16px;margin:16px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+button,.link{font:600 15px/1.5 system-ui;border:0;background:#096455;color:white;text-decoration:none;padding:13px 5px;border-radius:10px;text-align:center;cursor:pointer}
+span{display:block;font-size:14px;color:#536760}code{color:#065648;background:#e6f3ed;padding:2px 6px;border-radius:4px}
+textarea{width:100%;height:128px;font-size:16px}summary{cursor:pointer}footer{font-size:14px}
+</style>
+<small>MA BEN　 /　 iPHONE　 1.1</small>
+<h1>码本 · iPhone</h1>
+<a href="../" class="link" style="display:block">直接使用，无需安装</a>
+<p>只想处理一段文字？点上方按钮即可。想在其他 App 里轻点背面处理剪贴板，再继续下面的步骤。</p>
+<p>用 iPhone 的 Safari 打开本页。先导入两个脚本，再添加两个快捷指令。全程无需电脑，也无需安装键盘。</p>
+<section>
+<h2>01　导入两个脚本</h2>
+<p>安装并打开 <a href="https://apps.apple.com/cn/app/scriptable/id1405459188">Scriptable</a>。如果希望只保存在本机，先检查 Scriptable 的 iCloud 同步设置。</p>
+<div class="pair"><a class="link" download="码本转换.scriptable" href="encode.scriptable">下载转换脚本</a><a class="link" download="码本还原.scriptable" href="decode.scriptable">下载还原脚本</a></div>
+<p>分别打开下载好的文件，选择 Scriptable 并确认导入。若只看到预览，点「分享」→ Scriptable。保留名称「码本转换」和「码本还原」。已有同名脚本请先核对，避免覆盖自定义内容。</p>
+<details><summary>无法导入？改用复制方式</summary>
+<p>先点下方左边的复制按钮，切到 Scriptable 点 ＋，粘贴整段代码，命名为 <b>码本转换</b> 并保存。回到这里点右边的按钮，重复操作，命名为 <b>码本还原</b>。名称不要加空格或 .js。</p>
+<div class="pair"><button data-file="encode.js">复制转换脚本</button><button data-file="decode.js">复制还原脚本</button></div>
+<span id="status" role="status">每次复制都会替换剪贴板。请先保存第一个脚本。</span>
+<textarea hidden readonly aria-label="手动复制脚本"></textarea></details>
+<p><a href="encode.js">查看转换源码</a>　<a href="decode.js">查看还原源码</a></p>
+</section>
+<section>
+<h2>02　添加快捷指令</h2>
+<p>依次打开两个 iCloud 链接，点「获取快捷指令」并确认添加。已经有同名指令的可以跳过。</p>
+<div class="pair"><a class="link" href="https://www.icloud.com/shortcuts/1a63c21a8c024414b61943558ecb465c">添加码本转换</a><a class="link" href="https://www.icloud.com/shortcuts/ec42b207c38b462aa52a52c174efc564">添加码本还原</a></div>
+<span>iCloud 链接只含操作和脚本名。运行时，快捷指令会把剪贴板文字传给本机的 Scriptable。</span>
+</section>
+<section>
+<h2>03　用备忘录试一次</h2>
+<p>复制 <code>生活成本</code>，去「快捷指令」点「码本转换」，回备忘录粘贴，应看到 <code>/2026</code>。</p>
+<p>复制 <code>/2026</code>，点「码本还原」，再粘贴，应看到 <code>生活成本</code>。首次运行请核对系统权限提示。</p>
+<details><summary>没有得到预期结果？</summary><p>先确认 Scriptable 能打开两个同名脚本。点快捷指令右上角的「…」，检查 Run Script 里选择的是对应脚本，Parameter 指向上一步的文本，Run in App 关闭，最后一步将脚本结果拷贝到剪贴板。出现未知操作时先安装并打开 Scriptable，再重新添加指令。</p></details>
+</section>
+<section>
+<h2>04　绑定轻点背面</h2>
+<p>设置 → 辅助功能 → 触控 → 轻点背面。分别在列表下方找到对应的快捷指令。</p>
+<p><b>轻点两下</b>　码本转换<br><b>轻点三下</b>　码本还原</p>
+<p>以后复制纯文字，轻点背面，等运行完成再粘贴。不会自动发送，请核对结果。若设备不支持手势，可继续从「快捷指令」运行。</p>
+</section>
+<footer>本版内置 722 个公开词条，双方请用同一版。固定替换不加密，其他人也能还原。不要用它处理密码、验证码或私密信息。不要假定能通过平台审核或避免封号。脚本无网络请求，设备同步、备份和通用剪贴板另由系统设置决定。<p><a href="https://github.com/Kimili2008/MaBen-Web/tree/main/iphone">GitHub 上的脚本与说明</a></p></footer>
+<script>
+const statusLine=document.querySelector('#status'),area=document.querySelector('textarea')
+for(const button of document.querySelectorAll('button')){
+ const name=button.dataset.file==='encode.js'?'码本转换':'码本还原'
+ const source=fetch(button.dataset.file).then(r=>r.ok?r.text():null).catch(()=>null)
+ button.onclick=async()=>{
+  area.hidden=true
+  const text=await source
+  if(!text||!text.startsWith('// 码本 1.1')||!text.trim().endsWith('Script.complete()')){statusLine.textContent='脚本未完整加载，请刷新页面或点下方源码链接。';return}
+  try{await navigator.clipboard.writeText(text);statusLine.textContent='已复制。请粘贴到 Scriptable，命名为「'+name+'」。'}
+  catch{area.value=text;area.hidden=false;area.focus();area.select();statusLine.textContent='请在下方全选并复制，然后到 Scriptable 保存为「'+name+'」。'}
+ }
+}
+</script>
+</html>

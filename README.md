@@ -1,19 +1,21 @@
-# 码本
+# 码本轻点 · iPhone 三步设置
 
-**[直接使用，无需安装](https://kimili2008.github.io/MaBen-Web/)**
+1. 安装并打开一次 [Scriptable](https://apps.apple.com/cn/app/scriptable/id1405459188)。
+2. 点 [添加「码本轻点」](https://www.icloud.com/shortcuts/c18e8d4bc09d4543bb5242c3820c0f28)，确认添加。无需另装脚本。
+3. 在 **设置 → 辅助功能 → 触控 → 轻点背面 → 轻点两下**，选「码本轻点」。
 
-**[iPhone 安装页 · 导入脚本并添加快捷指令](https://kimili2008.github.io/MaBen-Web/iphone/)**　|　[新用户教程、脚本与 iCloud 链接](iphone/README.md)
+**复制文字 → 轻点背面两下 → 粘贴。** 同一个手势自动转换或还原。首次运行请联网，按提示确认权限。
 
-iPhone 快捷指令版有 722 条公开映射，在线网页版也已同步到 722 条。双方请使用相同版本。
+在备忘录复制「生活成本」试一下，粘贴应得到 `/2026`。复制它再试一次，应恢复原文。
 
-## [打开离线网页版](https://kimili2008.github.io/MaBen-Web/)
+[免安装网页版](https://kimili2008.github.io/MaBen-Web/) · [手机安装页](https://kimili2008.github.io/MaBen-Web/iphone/)
 
-下载 ZIP 并解压，在电脑上双击 **index.html**。无需安装、注册或启动服务器。浏览器打开后可以断网使用。
+<details>
+<summary>使用提示与隐私</summary>
 
-1. 输入文字，点「转换」。未匹配的内容会保留原样。
-2. 点「复制结果」，或手动选中复制。点「用结果继续」再点「还原」即可检查原文。
-3. 展开「编辑码本」可临时更改词条。双方须使用同一码本。刷新后恢复内置词条。
+- 若提示找不到操作，请先打开 Scriptable，再到「快捷指令」中点一次「码本轻点」。无法下载词表时，请检查网络。
+- 首次运行及缓存丢失后会从 GitHub Pages 下载 [722 条公开映射](https://kimili2008.github.io/MaBen-Web/iphone/words-v1.json)。下载请求不包含剪贴板文字。
+- 指令会替换剪贴板内容。普通编号也可能被识别为代码，发出前请核对。固定替换不加密。
+- [旧版双指令说明](https://github.com/Kimili2008/MaBen-Web/blob/main/iphone/legacy.md)
 
-iPhone 的「文件」预览可能无法执行 JavaScript。手机建议用 Safari 打开托管的网页。此版本在网页内使用，不能注册为 iOS 系统键盘。
-
-页面没有外部依赖，不主动上传文字，不保存输入历史。剪贴板和浏览器可能保留内容。固定替换没有保密性，无法保证通过审核或避免封号。
+</details>
