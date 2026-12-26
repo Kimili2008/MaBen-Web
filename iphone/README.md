@@ -1,21 +1,21 @@
-# 码本轻点 · iPhone 三步设置
+# 码本轻点·原生
 
-1. 安装并打开一次 [Scriptable](https://apps.apple.com/cn/app/scriptable/id1405459188)。
-2. 点 [添加「码本轻点」](https://www.icloud.com/shortcuts/c18e8d4bc09d4543bb5242c3820c0f28)，确认添加。无需另装脚本。
-3. 在 **设置 → 辅助功能 → 触控 → 轻点背面 → 轻点两下**，选「码本轻点」。
+无需 Scriptable。复制文字后轻点背面两下，转换结果会复制到剪贴板，还原则弹窗显示原文。
 
-**复制文字 → 轻点背面两下 → 粘贴。** 同一个手势自动转换或还原。首次运行请联网，按提示确认权限。
+1. [添加「码本轻点·原生」](https://www.icloud.com/shortcuts/76f9e5a727174248a7c8b7a2dda8b743)。设置时从「我的 iPhone」选一个本地文件夹。
+2. 在备忘录复制「生活成本」，打开「快捷指令」运行一次。**首次需要能访问 GitHub Pages 的外网**，按提示允许下载词库。词库保存到本机后可离线使用。
+3. 在 **设置 → 辅助功能（或无障碍）→ 触控 → 轻点背面 → 轻点两下**，选「码本轻点·原生」。
 
-在备忘录复制「生活成本」试一下，粘贴应得到 `/2026`。复制它再试一次，应恢复原文。
+试一下。复制「生活成本」，轻点两下后粘贴，应得到 `/2026`。复制 `/2026` 再轻点两下，应弹窗显示「生活成本」。
 
-[免安装网页版](https://kimili2008.github.io/MaBen-Web/) · [手机安装页](https://kimili2008.github.io/MaBen-Web/iphone/)
+[手机安装页](https://kimili2008.github.io/MaBen-Web/iphone/) · [免安装网页版](https://kimili2008.github.io/MaBen-Web/)
 
 <details>
-<summary>使用提示与隐私</summary>
+<summary>文件夹、网络与旧版</summary>
 
-- 若提示找不到操作，请先打开 Scriptable，再到「快捷指令」中点一次「码本轻点」。无法下载词表时，请检查网络。
-- 首次运行及缓存丢失后会从 GitHub Pages 下载 [722 条公开映射](https://kimili2008.github.io/MaBen-Web/iphone/words-v1.json)。下载请求不包含剪贴板文字。
-- 指令会替换剪贴板内容。普通编号也可能被识别为代码，发出前请核对。固定替换不加密。
-- [旧版双指令说明](https://github.com/Kimili2008/MaBen-Web/blob/main/iphone/legacy.md)
+- 如果添加时没出现文件夹选择，在快捷指令第一步把文件夹改成「我的 iPhone」中的本地文件夹。词库会保存到该目录下的 MaBenNative 文件夹。
+- 换机或删除词库文件后，需要重新联网下载。iCloud 链接只带原生操作和公开词库地址。下载请求不含剪贴板文字。
+- 普通编号也可能被当成代码。固定词语替换不加密，发送前请核对。
+- [旧版 Scriptable 说明](https://kimili2008.github.io/MaBen-Web/iphone/scriptable.html)
 
 </details>
