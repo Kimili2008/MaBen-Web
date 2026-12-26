@@ -14,15 +14,20 @@ span{display:block;font-size:14px;color:#536760}code{color:#065648;background:#e
 textarea{width:100%;height:128px;font-size:16px}summary{cursor:pointer}footer{font-size:14px}
 </style>
 <small>MA BEN　 /　 iPHONE　 1.1</small>
-<h1>复制、轻点、粘贴</h1>
-<p>用 iPhone 的 Safari 打开本页。先保存两个脚本，再添加两个快捷指令。全程无需电脑，也无需安装键盘。</p>
+<h1>码本 · iPhone</h1>
+<a href="../" class="link" style="display:block">直接使用，无需安装</a>
+<p>只想处理一段文字？点上方按钮即可。想在其他 App 里轻点背面处理剪贴板，再继续下面的步骤。</p>
+<p>用 iPhone 的 Safari 打开本页。先导入两个脚本，再添加两个快捷指令。全程无需电脑，也无需安装键盘。</p>
 <section>
-<h2>01　保存两个脚本</h2>
+<h2>01　导入两个脚本</h2>
 <p>安装并打开 <a href="https://apps.apple.com/cn/app/scriptable/id1405459188">Scriptable</a>。如果希望只保存在本机，先检查 Scriptable 的 iCloud 同步设置。</p>
-<p>先点左边的按钮，切到 Scriptable 点 ＋，粘贴整段代码，命名为 <b>码本转换</b> 并保存。回到这里点右边的按钮，重复操作，命名为 <b>码本还原</b>。名称不要加空格或 .js。</p>
+<div class="pair"><a class="link" download="码本转换.scriptable" href="encode.scriptable">下载转换脚本</a><a class="link" download="码本还原.scriptable" href="decode.scriptable">下载还原脚本</a></div>
+<p>分别打开下载好的文件，选择 Scriptable 并确认导入。若只看到预览，点「分享」→ Scriptable。保留名称「码本转换」和「码本还原」。已有同名脚本请先核对，避免覆盖自定义内容。</p>
+<details><summary>无法导入？改用复制方式</summary>
+<p>先点下方左边的复制按钮，切到 Scriptable 点 ＋，粘贴整段代码，命名为 <b>码本转换</b> 并保存。回到这里点右边的按钮，重复操作，命名为 <b>码本还原</b>。名称不要加空格或 .js。</p>
 <div class="pair"><button data-file="encode.js">复制转换脚本</button><button data-file="decode.js">复制还原脚本</button></div>
 <span id="status" role="status">每次复制都会替换剪贴板。请先保存第一个脚本。</span>
-<textarea hidden readonly aria-label="手动复制脚本"></textarea>
+<textarea hidden readonly aria-label="手动复制脚本"></textarea></details>
 <p><a href="encode.js">查看转换源码</a>　<a href="decode.js">查看还原源码</a></p>
 </section>
 <section>

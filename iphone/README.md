@@ -1,12 +1,16 @@
+**[免安装，直接使用 722 条词表](https://kimili2008.github.io/MaBen-Web/)**
+
 # 码本 · iPhone 新用户安装教程
 
-用 iPhone 的 Safari 打开 **[安装页（含一键复制脚本）](https://kimili2008.github.io/MaBen-Web/iphone/)**。本版用快捷指令处理剪贴板，不会增加系统键盘，也不会自动读取微信会话。
+用 iPhone 的 Safari 打开 **[安装页（下载脚本）](https://kimili2008.github.io/MaBen-Web/iphone/)**。本版用快捷指令处理剪贴板，不会增加系统键盘，也不会自动读取微信会话。
 
 ## 1. 准备 Scriptable
 
 安装并打开 [Scriptable（国区 App Store）](https://apps.apple.com/cn/app/scriptable/id1405459188)。如需本地保存，先检查 Scriptable 的 iCloud 设置。快捷指令和 Scriptable 的同步设置彼此独立。
 
-在安装页依次复制两个脚本。每复制一次，就切到 Scriptable 点 **＋**，粘贴整段代码，按下表命名并保存。不要把两个脚本粘贴在一起，也不要在名称后加扩展名。
+先下载 [码本转换](https://kimili2008.github.io/MaBen-Web/iphone/encode.scriptable) 和 [码本还原](https://kimili2008.github.io/MaBen-Web/iphone/decode.scriptable)。在「文件」中分别打开，用「分享」选择 Scriptable，核对名称并确认导入。
+
+如果设备无法导入，展开安装页的备用复制方式。每复制一次，就切到 Scriptable 点 **＋**，粘贴整段代码，按下表命名并保存。不要把两个脚本粘贴在一起，也不要在名称后加扩展名。
 
 | 脚本源文件 | Scriptable 中的准确名称 | 保存后在 iPhone 点此添加 |
 |---|---|---|
@@ -33,7 +37,7 @@
 - **出现未知操作**　先安装并启动 Scriptable，再重新添加快捷指令。
 - **粘贴的仍是原文**　用上面的例子测试。确认 Run Script 的 Parameter 选中了上一步的文本变量，Run in App 关闭，最后一步将脚本结果拷贝到剪贴板。未命中词表的文字本来就不会改变。
 - **想直接运行脚本**　在 Scriptable 中点脚本，看到预览后选择「复制完整结果」。这与快捷指令直接回写结果的方式不同。
-- **对方无法还原**　请双方使用同版的 722 条映射。旧网页版只有 264 条。避免对普通文本直接执行还原。
+- **对方无法还原**　请双方使用同版的 722 条映射。旧版离线包只有 264 条。避免对普通文本直接执行还原。
 
 ## 隐私和限制
 

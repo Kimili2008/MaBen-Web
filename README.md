@@ -1,8 +1,10 @@
 # 码本
 
-**[iPhone 安装页 · 复制脚本并添加快捷指令](https://kimili2008.github.io/MaBen-Web/iphone/)**　|　[新用户教程、脚本与 iCloud 链接](iphone/README.md)
+**[直接使用，无需安装](https://kimili2008.github.io/MaBen-Web/)**
 
-iPhone 快捷指令版有 722 条公开映射，下方网页版有 264 条。双方请使用相同版本。
+**[iPhone 安装页 · 导入脚本并添加快捷指令](https://kimili2008.github.io/MaBen-Web/iphone/)**　|　[新用户教程、脚本与 iCloud 链接](iphone/README.md)
+
+iPhone 快捷指令版有 722 条公开映射，在线网页版也已同步到 722 条。双方请使用相同版本。
 
 ## [打开离线网页版](https://kimili2008.github.io/MaBen-Web/)
 
