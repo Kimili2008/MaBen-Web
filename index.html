@@ -1,0 +1,330 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>码本 · 离线版</title>
+<style>
+body{background:#f1f4ef;color:#143e39;font:16px/1.6 system-ui;margin:3vh auto;padding:0 20px;max-width:600px}
+small{letter-spacing:3px}h1{font-size:36px;margin:6px 0}p{color:#546962;font-size:14px}
+textarea,output{display:block;border:1px solid #cedbd3;border-radius:14px;background:white;width:100%;padding:15px;font:17px/1.6 system-ui;box-sizing:border-box;resize:vertical;margin:7px 0 16px;white-space:pre-wrap;overflow-wrap:anywhere}
+button{cursor:pointer;border:0;border-radius:12px;background:#086652;color:white;padding:12px 16px;font:bold 16px system-ui;margin:0 5px 16px 0}button+button{background:#d8e7df;color:#143e39}output{min-height:90px}summary{cursor:pointer}
+</style>
+<small>MA BEN　/　离线版</small><h1>码本</h1>
+<p>仅在此页面处理。替换词语不等于加密，无法保证通过审核或避免封号。</p>
+<label>原文或代码<textarea id="src" rows="3" autocomplete="off" spellcheck="false">今天讨论言论自由</textarea></label>
+<button id="encode">转换</button><button id="decode">还原</button><button id="clear">清空</button>
+<div>结果</div><output id="result"></output>
+<button id="reuse">用结果继续</button><button id="copy">复制结果</button><div role="status" id="notice"></div>
+<details><summary>编辑码本</summary>
+<p>每行 /数字=词语，限 1 至 6 位数字。词语不能含 /。刷新后恢复示例。</p>
+<textarea id="book" rows="7" spellcheck="false">/456=习近平
+/1000=言论自由
+/1001=新闻自由
+/1002=出版自由
+/1003=集会自由
+/1004=结社自由
+/1005=宗教自由
+/1006=信仰自由
+/1007=学术自由
+/1008=表达自由
+/1009=迁徙自由
+/1010=人身自由
+/1011=思想自由
+/1012=民主自由
+/1013=自由
+/1014=民主
+/1015=人权
+/1016=普世价值
+/1017=公民权利
+/1018=公民社会
+/1019=公民运动
+/1020=公民抗命
+/1021=公民不服从
+/1022=宪政
+/1023=宪法
+/1024=法治
+/1025=法制
+/1026=司法独立
+/1027=三权分立
+/1028=权力制衡
+/1029=依法治国
+/1030=依法维权
+/1031=维权律师
+/1032=维权
+/1033=异议人士
+/1034=政治犯
+/1035=良心犯
+/1036=人权律师
+/1037=言論自由
+/1038=新聞自由
+/1039=人權
+/1040=維權
+/1100=网络审查
+/1101=内容审查
+/1102=自我审查
+/1103=审查制度
+/1104=审查
+/1105=审核
+/1106=敏感词
+/1107=敏感字
+/1108=关键词过滤
+/1109=文字狱
+/1110=网络封锁
+/1111=信息封锁
+/1112=信息茧房
+/1113=防火长城
+/1114=防火墙
+/1115=翻墙
+/1116=VPN
+/1117=GFW
+/1118=封号
+/1119=禁言
+/1120=删帖
+/1121=屏蔽
+/1122=限流
+/1123=网警
+/1124=网信办
+/1125=宣传部
+/1126=舆论管控
+/1127=舆论监督
+/1128=监控
+/1129=监视
+/1130=实名制
+/1131=隐私权
+/1132=举报
+/1133=约谈
+/1134=喝茶
+/1135=封杀
+/1136=審查
+/1137=翻牆
+/1138=封號
+/1200=中国共产党
+/1201=中国共产主义青年团
+/1202=共产党
+/1203=中共
+/1204=党中央
+/1205=中共中央
+/1206=政治局
+/1207=中央军委
+/1208=全国人大
+/1209=国务院
+/1210=国家主席
+/1211=总书记
+/1212=主席
+/1213=党政
+/1214=一党专政
+/1215=一党制
+/1216=多党制
+/1217=政党轮替
+/1218=独裁
+/1219=专制
+/1220=威权
+/1221=极权
+/1222=集权
+/1223=个人崇拜
+/1224=终身制
+/1225=连任
+/1226=修宪
+/1227=任期限制
+/1228=选举
+/1229=普选
+/1230=公投
+/1231=民主化
+/1232=反腐
+/1233=腐败
+/1234=贪污
+/1235=权贵
+/1236=官二代
+/1237=红二代
+/1238=太子党
+/1239=共產黨
+/1240=獨裁
+/1241=專制
+/1300=毛泽东
+/1301=邓小平
+/1302=江泽民
+/1303=胡锦涛
+/1304=李克强
+/1305=赵紫阳
+/1306=胡耀邦
+/1307=温家宝
+/1308=朱镕基
+/1309=李鹏
+/1310=周恩来
+/1311=刘少奇
+/1312=林彪
+/1313=华国锋
+/1314=王岐山
+/1315=李强
+/1316=蔡奇
+/1317=彭丽媛
+/1318=刘晓波
+/1319=刘霞
+/1320=艾未未
+/1321=陈光诚
+/1322=魏京生
+/1323=彭立发
+/1324=达赖喇嘛
+/1325=习近平总书记
+/1326=習近平
+/1327=毛澤東
+/1328=鄧小平
+/1329=劉曉波
+/1400=六四事件
+/1401=六四运动
+/1402=六四学运
+/1403=六四屠杀
+/1404=六四
+/1405=八九学运
+/1406=八九民运
+/1407=天安门广场
+/1408=天安门事件
+/1409=天安门
+/1410=天安門
+/1411=坦克人
+/1412=1989年6月4日
+/1413=8964
+/1414=文化大革命
+/1415=文革
+/1416=大跃进
+/1417=大饥荒
+/1418=三年困难时期
+/1419=反右运动
+/1420=反右
+/1421=土改
+/1422=知青
+/1423=四人帮
+/1424=造反派
+/1425=红卫兵
+/1426=反革命
+/1427=零八宪章
+/1428=茉莉花革命
+/1429=颜色革命
+/1430=白纸运动
+/1431=白纸革命
+/1432=白纸
+/1433=四通桥
+/1434=乌鲁木齐大火
+/1435=封城
+/1436=动态清零
+/1437=清零
+/1438=李文亮
+/1439=吹哨人
+/1440=白紙運動
+/1500=香港国安法
+/1501=国安法
+/1502=香港
+/1503=香港独立
+/1504=港独
+/1505=反送中
+/1506=雨伞运动
+/1507=占中
+/1508=一国两制
+/1509=光复香港
+/1510=时代革命
+/1511=台湾独立
+/1512=台独
+/1513=台湾
+/1514=台灣
+/1515=臺灣
+/1516=两岸统一
+/1517=武统
+/1518=和统
+/1519=两岸关系
+/1520=西藏
+/1521=藏独
+/1522=新疆
+/1523=新疆独立
+/1524=疆独
+/1525=维吾尔族
+/1526=再教育营
+/1527=集中营
+/1528=法轮功
+/1529=地下教会
+/1530=宗教迫害
+/1531=民族自治
+/1600=抗议
+/1601=示威
+/1602=游行
+/1603=集会
+/1604=静坐
+/1605=绝食
+/1606=罢工
+/1607=罢课
+/1608=罢市
+/1609=请愿
+/1610=上访
+/1611=维稳
+/1612=截访
+/1613=镇压
+/1614=清场
+/1615=抓捕
+/1616=逮捕
+/1617=拘留
+/1618=刑拘
+/1619=软禁
+/1620=失踪
+/1621=强迫失踪
+/1622=酷刑
+/1623=寻衅滋事
+/1624=颠覆国家政权
+/1625=煽动颠覆国家政权
+/1626=国家安全
+/1627=劳工权益
+/1628=工人运动
+/1629=独立工会
+/1630=女权主义
+/1631=女权
+/1632=性别平等
+/1633=同性恋
+/1634=同志权益
+/1635=抗議
+/1636=遊行
+/1637=罷工</textarea></details>
+<script>
+const $=id=>document.getElementById(id)
+function run(s,book,decode){
+ const m=new Map(),words=new Set()
+ for(const line of book.split(/\r?\n/).filter(Boolean)){
+  const a=line.match(/^(\/\d{1,6})=([^/]+)$/u)
+  if(!a||m.has(a[1])||words.has(a[2]))throw Error("请检查重复项或格式")
+  m.set(a[1],a[2]);words.add(a[2])
+ }
+ if(!m.size)throw Error("请填写码本")
+ const entries=[...m].sort((a,b)=>b[1].length-a[1].length)
+ let out=''
+ while(s){
+  if(decode && s.startsWith('//')){out+='/';s=s.slice(2);continue}
+  if(decode && s.startsWith('/')){
+   const key=s.match(/^\/\d*/)[0];s=s.slice(key.length)
+   out+=m.get(key)??key
+   if(m.has(key)&&s.startsWith(';'))s=s.slice(1)
+   continue
+  }
+  if(!decode){
+   const pair=entries.find(e=>s.startsWith(e[1]))
+   if(pair){s=s.slice(pair[1].length);out+=pair[0]+(/^[0-9;]/.test(s)?';':'');continue}
+   if(s[0]==='/')out+='/'
+  }
+  out+=s[0];s=s.slice(1)
+ }
+ return out
+}
+$('copy').onclick=async()=>{
+ const value=$('result').textContent
+ if(!value)return
+ try{await navigator.clipboard.writeText(value);$('notice').textContent='已复制到剪贴板'}
+ catch{
+ const range=document.createRange();range.selectNodeContents($('result'))
+ const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range)
+ $('notice').textContent='已选中结果，请手动复制'
+ }
+}
+document.addEventListener('input',()=>$('notice').textContent='')
+document.addEventListener('click',e=>{if(e.target!==$('copy'))$('notice').textContent=''},true)
+function update(d){try{$('result').textContent=run($('src').value,$('book').value,d)}catch(e){$('result').textContent='';$('notice').textContent=e.message}}
+$('encode').onclick=()=>update(false)
+$('decode').onclick=()=>update(true)
+$('clear').onclick=()=>{$('src').value=$('result').textContent=''}
+$('reuse').onclick=()=>{$('src').value=$('result').textContent;$('result').textContent=''}
+$('src').oninput=$('book').oninput=()=>{$('result').textContent=''}
+update(false)
+</script></html>
