@@ -1,4 +1,10 @@
-# 码本 · 离线版
+# 码本
+
+**[iPhone 安装页 · 复制脚本并添加快捷指令](https://kimili2008.github.io/MaBen-Web/iphone/)**　|　[新用户教程、脚本与 iCloud 链接](iphone/README.md)
+
+iPhone 快捷指令版有 722 条公开映射，下方网页版有 264 条。双方请使用相同版本。
+
+## [打开离线网页版](https://kimili2008.github.io/MaBen-Web/)
 
 下载 ZIP 并解压，在电脑上双击 **index.html**。无需安装、注册或启动服务器。浏览器打开后可以断网使用。
 
