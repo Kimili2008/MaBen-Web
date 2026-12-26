@@ -11,6 +11,7 @@ ol{margin:22px 0 16px;list-style:none;padding:4px 18px;background:white;border-r
 li{padding:16px 0 16px 40px;position:relative;counter-increment:step}li+li{border-top:1px solid #e3ebe6}
 li:before{content:counter(step);position:absolute;left:0;top:16px;border-radius:50%;width:27px;height:27px;text-align:center;background:#e0f0e9;color:#096455;font-weight:700}
 .cta{display:block;text-align:center;padding:12px 4px;margin-top:10px;font-weight:650;border-radius:10px;background:#096455;color:white;text-decoration:none}
+.settings-link{background:#e0f0e9;color:#096455}.settings-note{font-size:14px;color:#425f56;margin-bottom:0}
 aside,details{font-size:14px;color:#425f56}summary{cursor:pointer}details{margin:20px 0}code{background:#dfeee6;padding:2px 6px;border-radius:5px}
 </style>
 <small>MA BEN　 /　 iPHONE</small>
@@ -19,7 +20,11 @@ aside,details{font-size:14px;color:#425f56}summary{cursor:pointer}details{margin
 <ol>
 <li><a class="cta" href="https://www.icloud.com/shortcuts/76f9e5a727174248a7c8b7a2dda8b743">添加「码本轻点·原生」</a>设置时从「我的 iPhone」选一个本地文件夹。</li>
 <li>在备忘录复制「生活成本」，打开「快捷指令」运行一次。<strong>首次需要能访问 GitHub Pages 的外网</strong>，按提示允许下载词库。保存到本机后可离线使用。</li>
-<li>打开<strong>设置 → 辅助功能（或无障碍）→ 触控 → 轻点背面 → 轻点两下</strong>，选择「码本轻点·原生」。</li>
+<li>
+  在「轻点两下」中选择「码本轻点·原生」。
+  <a class="cta settings-link" href="prefs:root=ACCESSIBILITY&amp;path=TOUCH_REACHABILITY_TITLE/Back%20Tap">尝试打开「轻点背面」设置</a>
+  <p class="settings-note">若没有跳转，打开 iPhone 的「设置」，搜索「轻点背面」，再点「轻点两下」。</p>
+</li>
 </ol>
 <aside>第一次粘贴应得到 <code>/2026</code>。复制 <code>/2026</code> 再触发一次，应弹窗显示「生活成本」。</aside>
 <details><summary>设置没成功？</summary><p>看不到文件夹选择时，在快捷指令的第一步将文件夹改成「我的 iPhone」中的本地文件夹。换机或删除词库文件后，需要重新联网下载。固定替换不加密，普通编号也可能被识别为代码。</p><p><a href="scriptable.html">旧版 Scriptable 安装说明</a></p></details>
